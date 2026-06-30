@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "speakout",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--port", "3131"],
+      "port": 3131
+    },
+    {
+      "name": "profa-ai",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/DELL/Downloads/excalidraw/ai-tutor-app", "run", "dev"],
+      "port": 3010
+    }
+  ]
+}
